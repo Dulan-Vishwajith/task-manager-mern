@@ -1,3 +1,4 @@
+console.log("Task Routes Loaded");
 const express = require("express");
 
 const router = express.Router();

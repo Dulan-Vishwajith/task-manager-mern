@@ -21,7 +21,7 @@ app.use(
   require("./routes/testRoutes")
 );
 
-
+app.use("/api/tasks", require("./routes/taskRoutes"));
 
 const PORT = process.env.PORT || 5000;
 
