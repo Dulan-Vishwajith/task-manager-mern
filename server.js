@@ -11,8 +11,17 @@ const app = express();
 
 app.use(express.json());
 
+
+
 app.use("/api/users",
     require("./routes/userRoutes"));
+
+app.use(
+  "/api/test",
+  require("./routes/testRoutes")
+);
+
+
 
 const PORT = process.env.PORT || 5000;
 
